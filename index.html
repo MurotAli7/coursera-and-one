@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant Web App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="logo">My Restaurant</h1>
+  </header>
+
+  <main id="main-content">
+    <section id="tiles">
+      <a href="#" onclick="$dc.loadMenuItems($dc.randomCategoryShortName);">
+        <div class="tile">Specials</div>
+      </a>
+      <a href="#">
+        <div class="tile">Menu</div>
+      </a>
+      <a href="#">
+        <div class="tile">Map</div>
+      </a>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
